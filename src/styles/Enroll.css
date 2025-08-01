@@ -1,0 +1,70 @@
+.enroll-page {
+  background-color: hsl(240, 13%, 94%);
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 10vw;
+  min-height: 100vh;
+}
+
+.enroll-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.enroll-header h1 {
+  font-size: 3rem;
+  color: #2a164d;
+  margin-bottom: 10px;
+}
+
+.enroll-header p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.enroll-section {
+  margin-bottom: 50px;
+}
+
+.enroll-section h2 {
+  font-size: 2rem;
+  color: #0b0811;
+  margin-bottom: 20px;
+  padding-left: 15px;
+}
+
+.enroll-section ul,
+.enroll-section ol {
+  padding-left: 30px;
+  line-height: 1.8;
+}
+
+.program-card {
+  background-color: #ffffff;
+  border-left: 6px solid #170636;
+  border-radius: 12px;
+  padding: 35px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+}
+
+.program-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #0e0d10;
+}
+
+.program-card p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+a {
+  color: #619feb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

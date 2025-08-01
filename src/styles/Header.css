@@ -1,0 +1,107 @@
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  overflow: hidden;
+}
+
+.carousel-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%) blur(2px);
+  transition: 1s step-end;
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* Optional dark overlay */
+}
+.carousel {
+  border-radius: 0 !important;
+}
+
+
+.carousel-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  z-index: 2;
+  backdrop-filter: blur(4px);
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
+}
+
+.carousel-text h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.carousel-text p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+@media screen and (max-width: 1024px) {
+  .carousel-text h2 {
+    font-size: 2.5rem;
+  }
+
+  .carousel-text p {
+    font-size: 1.1rem;
+    padding: 0 1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .carousel {
+    height: 70vh;
+  }
+
+  .carousel-text {
+    padding: 1.5rem;
+  }
+
+  .carousel-text h2 {
+    font-size: 2rem;
+  }
+
+  .carousel-text p {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .carousel {
+    height: 60vh;
+  }
+
+  .carousel-text {
+    padding: 1rem;
+    backdrop-filter: none;
+    background-color: rgba(0, 0, 0, 0.6); /* Stronger contrast for tiny screens */
+  }
+
+  .carousel-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-text p {
+    font-size: 0.95rem;
+  }
+}

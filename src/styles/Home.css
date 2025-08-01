@@ -1,0 +1,417 @@
+/* Section Defaults */
+section {
+  padding: 4rem 10%;
+}
+
+.problem-section,
+.mission-vision-section,
+.programs-section,
+.impact-section,
+.get-involved-section,
+.testimonials-section,
+.partners-section {
+  text-align: center;
+}
+
+/* Logo size */
+.logo img {
+  width: 130px;
+  height: auto;
+}
+
+/* Mission */
+.mission-vision-section p {
+  font-size: 1.1rem;
+  color: #090303;
+  margin-bottom: 1rem;
+}
+.mission-vision-section {
+  padding: 4rem 10%;
+}
+
+.mission-content {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.mission-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.mission-image {
+  flex: 1;
+  text-align: center;
+}
+
+.mission-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Programs */
+.program-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.program-card {
+  background: #f5f5f5;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.program-card:hover {
+  transform: translateY(-5px);
+}
+.program-card h3 {
+  color: #070c49;
+  margin-bottom: 0.5rem;
+}
+
+/* Impact Section */
+/* New Impact Section */
+.impact-new-section {
+  background: linear-gradient(90deg, #0b1120 0%, #0f172a 100%);
+  color: white;
+  padding: 4rem 10%;
+}
+
+.impact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.impact-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.impact-text h2 {
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.impact-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #e2e8f0;
+  margin-bottom: 2rem;
+}
+
+.impact-button {
+  padding: 0.8rem 1.6rem;
+  background-color: #7b5bfb;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.impact-button:hover {
+  background-color: #5c3ff2;
+}
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  flex: 1;
+  min-width: 280px;
+}
+
+.impact-card {
+  background: #1e293b;
+  padding: 1.8rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+}
+
+.impact-card h3 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.impact-card p {
+  font-size: 1rem;
+  color: #cbd5e1;
+  line-height: 1.4;
+}
+
+.impact-card span {
+  display: block;
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-top: 0.3rem;
+}
+
+/* Color Variants */
+.impact-card.pink h3 {
+  color: #f472b6;
+}
+.impact-card.blue h3 {
+  color: #60a5fa;
+}
+.impact-card.orange h3 {
+  color: #f97316;
+}
+.impact-card.green h3 {
+  color: #4ade80;
+}
+
+/* Get Involved */
+.involvement-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.involve-card {
+  background-color: #f1f5f9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.involve-card:hover {
+  transform: translateY(-5px);
+}
+
+.involve-card h3 {
+  margin-bottom: 0.8rem;
+  color: #060a3e;
+  font-weight: 500;
+  font-size: 1.6rem;
+}
+
+.involve-card p {
+  color: #334155;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+
+/* 🔄 Testimonials Section */
+.testimonials-section {
+  padding: 3rem 2rem;
+ background: linear-gradient(90deg, #0b1120 0%, #0f172a 100%);
+  text-align: center;
+  
+}
+
+.testimonials-section h2 {
+  font-size: 2.9rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+/* ⭐ Zigzag Layout with Transparent Background */
+.testimonial-zigzag {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.05); /* transparent look */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem auto; /* this will center it */
+  backdrop-filter: blur(4px);
+  gap: 2rem;
+  flex-wrap: wrap;
+  transition: transform 0.3s ease;
+  max-width: 1000px;
+  width: 90%; /* responsive width */
+}
+
+
+.testimonial-zigzag:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-zigzag.left {
+  flex-direction: row;
+}
+
+.testimonial-zigzag.right {
+  flex-direction: row-reverse;
+}
+
+.testimonial-photo-box img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #14033e;
+  margin-bottom: 20px;
+}
+.testimonial-photo-box img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-text {
+  flex: 1;
+  color: white;
+  min-width: 260px;
+  text-align: left;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.testimonial-text2 h4 {
+  margin-bottom: 0.3rem;
+  font-size: 1.6rem;
+  color: #ffdf9e;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.testimonial-role {
+  font-size: 0.9rem;
+  color: #ccc;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.testimonial-text p {
+  font-size: 1rem;
+  color: #f3f3f3;
+  line-height: 1.6;
+}
+
+/* Partners */
+.logo-cloud {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.logo-cloud img {
+  width: 120px;
+  height: auto;
+}
+
+.styled-hr {
+  width: 600px;
+  height: 4px;
+  background-color: #060a3e;
+  border: none;
+  margin: 0.5rem auto 2rem;
+  border-radius: 2px;
+}
+
+h2 {
+  color: #060a3e;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.imghover {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.imghover:hover {
+  transform: scale(1.05);
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 1024px) {
+  .mission-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .program-list {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  .impact-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .impact-box {
+    width: 90%;
+    margin: 1rem 0;
+  }
+
+  .logo-cloud {
+    gap: 1rem;
+  }
+
+  section {
+    padding: 3rem 5%;
+  }
+
+  .testimonial-zigzag {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .testimonial-photo-box img {
+    margin-bottom: 1rem;
+  }
+
+  .testimonial-text {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  h2 {
+    font-size: 2rem;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .cta-buttons button {
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .program-card {
+    padding: 1rem;
+  }
+
+  .mission-image img {
+    max-width: 100%;
+  }
+
+  .styled-hr {
+    width: 80%;
+  }
+
+  .logo-cloud img {
+    width: 90px;
+  }
+}

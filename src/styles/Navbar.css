@@ -1,0 +1,161 @@
+/* Navbar Styles */
+.navbar {
+  background-color: #f6f6fc;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px !important; 
+  width: auto !important;
+  transition: transform 0.3s ease;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 5rem;
+  list-style: none;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: rgb(7, 6, 6);
+  font-weight: 500;
+  font-size: 20px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #1e2bb8;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  z-index: 1001;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: rgb(11, 10, 10);
+  transition: all 0.3s ease;
+}
+
+/* Hamburger Animation */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    position: fixed;
+    top: 60px; /* below navbar */
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 60px);
+    background-color: #eaebfa;
+    overflow-y: auto;
+    transition: transform 0.3s ease;
+    transform: translateY(-100%);
+    z-index: 999;
+    color: black;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    padding: 1.2rem 1rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  .nav-links li a {
+    color: white;
+    font-size: 18px;
+    display: block;
+    width: 100%;
+  }
+
+  .nav-links li a:hover,
+  .nav-links li a.active {
+    color: #f6f6fc;
+    background-color: #3e47cb;
+  }
+}
+
+/* Update this in your existing CSS */
+
+/* Mobile Responsive Fixes */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    position: fixed;
+    top: 0; /* changed from 60px */
+    left: 0;
+    width: 100%;
+    height: 100vh; /* full screen */
+    background-color: #3e47cb; /* dark background for white links */
+    overflow-y: auto;
+    transition: transform 0.3s ease;
+    transform: translateY(-100%);
+    z-index: 998; /* below hamburger */
+    padding-top: 6rem; /* space for navbar */
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+  }
+
+  .nav-links li a {
+    color: white;
+    font-size: 18px;
+    display: block;
+    width: 100%;
+    padding: 1rem 0;
+  }
+
+  .nav-links li a:hover,
+  .nav-links li a.active {
+    color: #f6f6fc;
+    background-color: #2f38a5;
+  }
+
+  .hamburger {
+    display: flex;
+    z-index: 1001; /* ensure it's above nav-links */
+  }
+}

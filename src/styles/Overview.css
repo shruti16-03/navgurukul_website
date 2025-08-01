@@ -1,0 +1,40 @@
+.overview {
+  background-color: #f9f9f9;
+  padding: 50px 20px;
+}
+
+.overview .container {
+  max-width: 900px;
+  margin: auto;
+  text-align: left;
+}
+
+.overview h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.overview p {
+  font-size: 19px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.container {
+  padding: 2rem;
+  line-height: 1.7;
+  font-size: 1rem;
+  color: #222;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #f57c00; 
+}
+
+.highlight {
+  color: hsl(30, 13%, 12%); 
+}
