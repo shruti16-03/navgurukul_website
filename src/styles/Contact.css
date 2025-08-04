@@ -24,7 +24,6 @@
   flex-wrap: wrap;
   align-items: flex-start;
   gap: 30px;
-  margin: 40px 0;
 }
 
 .contact-info {
@@ -201,4 +200,16 @@
   .map-container iframe {
     height: 200px;
   }
+}
+
+.map-full-width {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.map-full-width iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 12px;
 }

@@ -21,7 +21,8 @@ function Footer() {
           <div className="footer-section">
             <h4>Quick Links</h4>
             <ul>
-              <li><a href="/about" style={{textDecoration: 'none'}}>Our Mission</a></li>
+              <li><a href="/" style={{textDecoration: 'none'}}>Home</a></li>
+              <li><a href="/about" style={{textDecoration: 'none'}}>About Us</a></li>
               <li><a href="/council&details" style={{textDecoration: 'none'}}>Council & Details</a></li>
               <li><a href="/blogs" style={{textDecoration: 'none'}}>Blogs</a></li>
               <li><a href="/enroll" style={{textDecoration: 'none'}}>Enroll</a></li>

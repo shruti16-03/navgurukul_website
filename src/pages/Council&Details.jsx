@@ -114,7 +114,7 @@ const CouncilAndDetails = () => {
         <p>Teamwork Activity</p>
       </div>
       <div className="image-card">
-        <img src="/images/monthly1.jpg" alt="Kitchen Duty" />
+        <img src="eating.jpg" alt="Kitchen Duty" />
         <p>Kitchen Duty</p>
       </div>
      <div className="image-card">

@@ -140,55 +140,42 @@ const Home = () => {
       <img src="riyariys.jpg" alt="Riya" />
      <div className="testimonial-text2">   
       <h4>Riya Riya</h4>
-      <span className="testimonial-role">Graduate, 2021</span>
+      <span className="testimonial-role">Backend Developer</span>
     </div>  
     </div>
     <div className="testimonial-text">  
-      <p>Before NavGurukul, I had never touched a computer. With the right guidance and support, I became a software developer. Today, I support my family with pride and independence.</p>
+      <p>Before NavGurukul, I had never touched a computer. With the right guidance and support, I became a backend developer. Today, I support my family with pride and independence. I am very grateful to NavGurukul for this opportunity. The skills I gained have truly transformed my life. It was not easy th</p>
     </div>
   </div>
 
   {/* Card 2 - Right Photo */}
     <div className="testimonial-zigzag right">
     <div className="testimonial-photo-box">
-      <img src="riyariys.jpg" alt="Riya" />
+      <img src="aanjali.jpg" alt="Riya" />
      <div className="testimonial-text2">   
-      <h4>Riya Riya</h4>
-      <span className="testimonial-role">Graduate, 2021</span>
+      <h4>Aanjali Singh</h4>
+      <span className="testimonial-role">Fullstack Developer</span>
     </div>  
     </div>
     <div className="testimonial-text">  
-      <p>Before NavGurukul, I had never touched a computer. With the right guidance and support, I became a software developer. Today, I support my family with pride and independence.</p>
+      <p>I am incredibly grateful to NavGurukul for believing in me. The skills I gained have opened doors I never thought possible. Today, I work as a fullstack developer, and I am proud to contribute to meaningful projects. I look forward to continuing my journey and making a positive impact in the tech industry.</p>
     </div>
   </div>
 
   {/* Card 3 - Left Photo */}
     <div className="testimonial-zigzag left">
     <div className="testimonial-photo-box">
-      <img src="riyariys.jpg" alt="Riya" />
+      <img src="prerna.jpg" alt="Prerna" />
      <div className="testimonial-text2">   
-      <h4>Riya Riya</h4>
-      <span className="testimonial-role">Graduate, 2021</span>
+      <h4>Prerna Gupta</h4>
+      <span className="testimonial-role">Navgurukul</span>
     </div>  
     </div>
     <div className="testimonial-text">  
-      <p>Before NavGurukul, I had never touched a computer. With the right guidance and support, I became a software developer. Today, I support my family with pride and independence.</p>
+      <p>I got job at Navgurukul where I am developing my leadership and communication skills. I am grateful for the opportunities to learn and grow. I am truly happy that after learning these skills, I can contribute to my community and help others. So proud to be a part of this journey!</p>
     </div>
   </div>
 
-  {/* Card 4 - Right Photo */}
-  <div className="testimonial-zigzag right">
-    <div className="testimonial-photo-box">
-      <img src="riyariys.jpg" alt="Riya" />
-     <div className="testimonial-text2">   
-      <h4>Riya Riya</h4>
-      <span className="testimonial-role">Graduate, 2021</span>
-    </div>  
-    </div>
-    <div className="testimonial-text">  
-      <p>Before NavGurukul, I had never touched a computer. With the right guidance and support, I became a software developer. Today, I support my family with pride and independence.</p>
-    </div>
-  </div>
 </section>
 
 

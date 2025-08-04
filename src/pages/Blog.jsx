@@ -175,7 +175,8 @@ const Blog = () => {
 
   return (
     <>
-    <Events/>
+      <Events />
+
       {/* Category Filters */}
       <div className="blog-filters">
         {["Hackathon", "Events", "Personal Stories"].map((cat) => (
@@ -198,43 +199,44 @@ const Blog = () => {
           {filteredBlogs.map((blog) => (
             <div key={blog.id} className="blog-card">
               {blog.videos ? (
-  blog.videos.map((video, index) => (
-    <div key={index} className="video-card">
-      <div className="video-frame">
-        <iframe
-          src={video.link}
-          title={`video-${index}`}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        ></iframe>
-      </div>
-      <p className="video-caption">{video.text}</p>
-    </div>
-  ))
-) : blog.image ? (
+                blog.videos.map((video, index) => (
+                  <div key={index} className="video-card">
+                    <div className="video-frame">
+                      <iframe
+                        src={video.link}
+                        title={`video-${index}`}
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      ></iframe>
+                    </div>
+                    <p className="video-caption">{video.text}</p>
+                  </div>
+                ))
+              ) : blog.image ? (
+                <img src={blog.image} alt={blog.title} className="blog-image" />
+              ) : blog.images && (
+                <div className="carousel-images">
+                  {blog.images.map(
+                    (src, index) =>
+                      src && <img key={index} src={src} alt={`Slide ${index}`} />
+                  )}
+                </div>
+              )}
 
-  <img src={blog.image} alt={blog.title} className="blog-image" />
-) : blog.images && (
-  <div className="carousel-images">
-    {blog.images.map(
-      (src, index) =>
-        src && <img key={index} src={src} alt={`Slide ${index}`} />
-    )}
-  </div>
-)}
-
-              <div className="blog-content">
-                <h3 style={{ marginBottom: "20px" }}>{blog.title}</h3>
-                {/* Use pre for template literal content */}
-                {blog.content.includes('\n') ? (
-                  <pre style={{ whiteSpace: "pre-wrap", fontFamily: "inherit", lineHeight: '1.6' }}>
-                    {blog.content}
-                  </pre>
-                ) : (
-                  <p style={{ letterSpacing: "1px" }}>{blog.content}</p>
-                )}
-                <span className="blog-tag">{blog.category}</span>
-              </div>
+              {/* Content only if present */}
+              {blog.content && (
+                <div className="blog-content">
+                  <h3 style={{ marginBottom: "20px" }}>{blog.title}</h3>
+                  {blog.content.includes('\n') ? (
+                    <pre style={{ whiteSpace: "pre-wrap", fontFamily: "inherit", lineHeight: '1.6' }}>
+                      {blog.content}
+                    </pre>
+                  ) : (
+                    <p style={{ letterSpacing: "1px" }}>{blog.content}</p>
+                  )}
+                  <span className="blog-tag">{blog.category}</span>
+                </div>
+              )}
             </div>
           ))}
         </div>
@@ -244,3 +246,4 @@ const Blog = () => {
 };
 
 export default Blog;
+
